@@ -1,0 +1,1 @@
+Babibot's purpose is to become the best RPG and MMO bot in the universe. Except I won't spend so much time on it. XD
